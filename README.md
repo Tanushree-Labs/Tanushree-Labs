@@ -71,7 +71,6 @@ I enjoy experimenting with ideas, learning new technologies and building things 
 - AI agents and multi-agent systems
 - Data visualisation and storytelling
 
----
 
 ### 📊 GitHub Activity
 
@@ -83,7 +82,36 @@ I enjoy experimenting with ideas, learning new technologies and building things 
 
 </div>
 
----
+### ⭐ Featured Projects
+
+<div align="center">
+
+<a href="https://github.com/Tanushree-Labs/project-recall">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Tanushree-Labs&repo=project-recall&theme=tokyonight&hide_border=true" />
+</a>
+
+<a href="https://github.com/Tanushree-Labs/internship-application-funnel-analysis">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Tanushree-Labs&repo=internship-application-funnel-analysis&theme=tokyonight&hide_border=true" />
+</a>
+
+</div>
+
+### 📊 GitHub Statistics
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Tanushree-Labs&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tanushree-Labs&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
+
+</div>
+
+
+<div align="center">
+
+*Learning, experimenting and building — one project at a time.*
+
+</div>
 
 <div align="center">
 
