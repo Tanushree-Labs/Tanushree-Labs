@@ -31,6 +31,7 @@ I enjoy experimenting with ideas, learning new technologies and building things 
 - **Machine Learning & AI** – Predictive modelling, intelligent applications and AI agents.
 - **Computational Research** – Exploring how programming and statistical techniques can support scientific research.
 
+
 ### 🚀 Projects & Experiments
 
 | Project | Description |
@@ -71,20 +72,21 @@ I enjoy experimenting with ideas, learning new technologies and building things 
 - AI agents and multi-agent systems
 - Data visualisation and storytelling
 
----
+
 ### ⭐ Featured Projects
 
-[![Project Recall](https://github-readme-stats.vercel.app/api/pin/?username=Tanushree-Labs&repo=project-recall&theme=tokyonight&hide_border=true)](https://github.com/Tanushree-Labs/project-recall)
+[![Project Recall](https://github-stats-extended.vercel.app/api/pin/?username=Tanushree-Labs&repo=project-recall&theme=tokyonight&hide_border=true)](https://github.com/Tanushree-Labs/project-recall)
 
-[![Internship Application Funnel Analysis](https://github-readme-stats.vercel.app/api/pin/?username=Tanushree-Labs&repo=internship-application-funnel-analysis&theme=tokyonight&hide_border=true)](https://github.com/Tanushree-Labs/internship-application-funnel-analysis)
+[![Internship Application Funnel Analysis](https://github-stats-extended.vercel.app/api/pin/?username=Tanushree-Labs&repo=internship-application-funnel-analysis&theme=tokyonight&hide_border=true)](https://github.com/Tanushree-Labs/internship-application-funnel-analysis)
 
 ### 📊 GitHub Statistics
 
-![GitHub Statistics](https://github-readme-stats.vercel.app/api?username=Tanushree-Labs&show_icons=true&theme=tokyonight&hide_border=true)
+![GitHub Statistics](https://github-stats-extended.vercel.app/api?username=Tanushree-Labs&show_icons=true&theme=tokyonight&hide_border=true)
 
-![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Tanushree-Labs&layout=compact&theme=tokyonight&hide_border=true)
+![Most Used Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=Tanushree-Labs&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
+
 <div align="center">
 
 *Learning, experimenting and building — one project at a time.*
