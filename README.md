@@ -71,7 +71,7 @@ I enjoy experimenting with ideas, learning new technologies and building things 
 - AI agents and multi-agent systems
 - Data visualisation and storytelling
 
-
+---
 ### ⭐ Featured Projects
 
 [![Project Recall](https://github-readme-stats.vercel.app/api/pin/?username=Tanushree-Labs&repo=project-recall&theme=tokyonight&hide_border=true)](https://github.com/Tanushree-Labs/project-recall)
@@ -84,7 +84,7 @@ I enjoy experimenting with ideas, learning new technologies and building things 
 
 ![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Tanushree-Labs&layout=compact&theme=tokyonight&hide_border=true)
 
-
+---
 <div align="center">
 
 *Learning, experimenting and building — one project at a time.*
